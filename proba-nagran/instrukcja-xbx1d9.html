@@ -1,0 +1,100 @@
+<!doctype html><html lang='pl'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><meta name='robots' content='noindex,nofollow'><title>Próba nagrań na telefonach · instrukcja</title><style>/* Kopia 1:1 z generator-debat/apka/styl.css. Wygląd A „Tablica wyników” (makiety/kierunek-A-v2.html): tokeny i elementy wspólne wszystkich stron.
+   Tokeny i typografia 1:1 z makiety. Strony: <body class="k1"> (jasna) albo <body class="k1 k1-ciemny">.
+   Kontrast WCAG AA sprawdzony dla par tokenów (najniższa para szary/ciem2: 4,9:1). */
+:root {
+  --tlo: #F2F0EB; --biel: #FFFFFF; --ink: #16181D; --mute: #4F5560; --linia: #D6D2C8; --ciem: #16181D; --ciem2: #22262E; --ciem3: #2E333D;
+  --jasny: #C9CED8; --szary: #8B93A1; --tak: #1D5FD6; --nie: #C2410C; --tak-j: #7AAEFF; --nie-j: #FF9B54; --zolty: #FFC94D; --uwaga: #8A3A0A; --uwaga-t: #FDEBD9;
+  --kond: "Avenir Next Condensed", "DIN Condensed", "Bahnschrift SemiCondensed", "Arial Narrow", sans-serif;
+  --tekst: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+h1, h2, h3, h4, p, dl, dd, figure, blockquote { margin: 0; }
+ol, ul { margin: 0; padding: 0; list-style: none; }
+[hidden] { display: none !important; }
+button { cursor: pointer; touch-action: manipulation; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid var(--zolty); outline-offset: 2px; }
+.k1 :focus-visible { outline-color: var(--tak); }
+.k1-ciemny :focus-visible { outline-color: var(--zolty); }
+
+.k1 { font: 16px/1.45 var(--tekst); color: var(--ink); background: var(--tlo); }
+:where(.k1) button, :where(.k1) input, :where(.k1) select { font: inherit; }
+.k1-ciemny { background: var(--ciem); color: #fff; }
+.ik { width: 1em; height: 1em; flex: none; vertical-align: -.14em; }
+.kbd { display: inline-block; min-width: 1.9em; padding: 0 .4em; border: 1px solid currentColor; border-bottom-width: 3px; border-radius: 4px; font-size: .85em; text-align: center; line-height: 1.5; }
+.num { font-variant-numeric: tabular-nums; }
+.qr { display: block; shape-rendering: crispEdges; }
+.qr svg { display: block; width: 100%; height: auto; }
+
+/* przełączniki: język i widok urządzenia */
+.k1 .jez, .k1 .urz { display: inline-flex; border: 1px solid currentColor; }
+.k1 .jez button, .k1 .urz button { background: none; border: 0; color: inherit; font-weight: 600; padding: 0 14px; min-height: 44px; white-space: nowrap; }
+.k1 .jez button[aria-pressed="true"], .k1 .urz button[aria-pressed="true"] { background: #fff; color: var(--ciem); }
+
+/* przyciski */
+.k1-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border: 1px solid var(--ink); background: var(--biel); color: var(--ink); font-weight: 600; white-space: nowrap; text-decoration: none; }
+.k1-btn.pelny { background: var(--ciem); color: #fff; }
+.k1-btn:disabled { border-color: var(--linia); color: var(--mute); background: transparent; font-weight: 400; }
+.k1-ciemny .k1-btn { background: transparent; color: #fff; border-color: #fff; }
+.k1-ciemny .k1-btn.pelny { background: #fff; color: var(--ciem); }
+.k1-ciemny .k1-btn:disabled { border-color: var(--ciem3); color: var(--szary); }
+.k1-btn-gl { display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 24px; border: 0; background: var(--zolty); color: var(--ciem); font: 700 22px/1 var(--kond); }
+.k1-btn-gl:disabled { opacity: .6; }
+.k1-akcje { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* drobne teksty */
+.k1-meta { font-size: 14px; color: var(--mute); }
+.k1-ciemny .k1-meta { color: var(--jasny); }
+.k1-ang { display: block; color: var(--mute); font-size: 15px; }
+.k1-ciemny .k1-ang { color: var(--jasny); }
+.k1-hint { font-size: 14px; color: var(--jasny); }
+.k1 a { color: var(--tak); }
+.k1-ciemny a { color: var(--tak-j); }
+.k1-powiedz { font-size: 13px; font-weight: 700; color: var(--mute); display: block; }
+.k1-ciemny .k1-powiedz { color: var(--jasny); }
+.k1-tylko { display: flex; gap: 8px; align-items: center; padding: 10px 12px; background: var(--uwaga-t); color: var(--uwaga); font-weight: 700; font-size: 15px; }
+.k1-tylko .ik { width: 20px; height: 20px; }
+.komunikat { padding: 10px 12px; background: var(--uwaga-t); color: var(--uwaga); font-weight: 600; font-size: 15px; }
+.komunikat-sesji { padding: 48px 24px; font: 700 28px/1.2 var(--kond); text-align: center; }
+
+/* stan łącza */
+.k1-lacze { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--jasny); white-space: nowrap; }
+.k1-lacze::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--nie-j); }
+.k1-lacze.czesc::before { background: var(--zolty); }
+.k1-lacze.ok::before { background: #4ADE80; }
+
+/* TAK i NIE: kolor plus kształt (kółko i kwadrat), żeby nie polegać na samym kolorze */
+.strona-tak { color: var(--tak); }
+.strona-nie { color: var(--nie); }
+.k1-ciemny .strona-tak { color: var(--tak-j); }
+.k1-ciemny .strona-nie { color: var(--nie-j); }
+
+/* tryb testowy */
+.baner-testu { background: var(--zolty); color: var(--ciem); font-weight: 700; text-align: center; padding: 8px 16px; letter-spacing: .02em; }
+
+/* instrukcja.html: jasna strona do czytania i druku, wygląd A. */
+.ins main { max-width: 860px; margin: 0 auto; padding: 40px 24px 64px; display: grid; gap: 28px; }
+.ins header { padding-bottom: 20px; border-bottom: 6px solid var(--ciem); }
+.ins h1 { font: 700 46px/1.02 var(--kond); }
+.ins .lead { margin-top: 10px; font-size: 19px; color: var(--mute); }
+.ins h2 { font: 700 28px/1.1 var(--kond); margin-bottom: 10px; }
+.ins section > ol, .ins section > ul { display: grid; gap: 8px; padding-left: 22px; list-style: decimal; }
+.ins section > ul { list-style: disc; }
+.ins p + p { margin-top: 8px; }
+.ins .krok { padding: 16px 0; border-top: 1px solid var(--linia); display: grid; gap: 8px; }
+.ins .krok h3 { font: 700 22px/1.2 var(--kond); }
+.ins .krok h3 span { color: var(--mute); }
+.ins .typ, .ins .mal { font-size: 14px; color: var(--mute); }
+.ins .mow { padding-left: 12px; border-left: 4px solid var(--zolty); }
+.ins .opcje { padding-left: 22px; list-style: upper-alpha; }
+.ins .zr { display: grid; gap: 4px; padding-left: 18px; list-style: disc; font-size: 15px; }
+.ins .zr a { overflow-wrap: anywhere; }
+.ins .dla { padding: 10px 12px; background: var(--biel); font-size: 15px; }
+/* dwie wersje językowe w jednym pliku: widać jedną (przełącznik PL/EN, ?jez=en) */
+.ins-gora { max-width: 860px; margin: 0 auto; padding: 16px 24px 0; display: flex; justify-content: flex-end; }
+.ins main.w-en, body[data-jez="en"].ins main.w-pl { display: none; }
+body[data-jez="en"].ins main.w-en { display: grid; }
+@media print { .ins main { padding: 0; } .ins .krok { break-inside: avoid; } }
+</style></head><body class='k1 ins'><nav class='ins-gora'><div class='jez' role='group' aria-label='Język / Language'><button type='button' data-j='pl'>PL</button><button type='button' data-j='en'>EN</button></div></nav><main lang='pl' class='w-pl'><header><h1>Próba nagrań na telefonach</h1><p class='lead'>Zajęcia tylko do próby: krótkie i długie nagranie, wpis do teczki wyjazdu.</p></header><section><h2>Cel</h2><p>Zajęcia tylko do próby: krótkie i długie nagranie, wpis do teczki wyjazdu.</p><p>Uczniowie pracują w zespołach (domyślnie 3; liczbę od 2 do 10 wybierasz przy otwarciu zajęć). Jeden telefon na zespół wystarczy.</p></section><section><h2>Uruchomienie</h2><ol><li>Na tablecie albo laptopie otwórz konsolę prowadzącego: na stronie uruchamiania zajęć kliknij „Otwórz konsolę prowadzącego”. Strona pokaże kod zajęć u góry. Adresu konsoli nie pokazuj uczniom. Przełącznik PL/EN ustala język zajęć, także na telefonach uczniów.</li><li>Na komputerze przy telewizorze otwórz ekran TV przyciskiem „Otwórz ekran TV” w konsoli prowadzącego albo „Otwórz TV” na stronie uruchamiania zajęć. Kliknij „Kliknij, aby zacząć”: włącza pełny ekran i dźwięki timera.</li><li>Uczniowie skanują kod QR z telewizora. Kto nie może zeskanować, otwiera adres z ekranu i wpisuje kod. Telefony nie mają przełącznika języka.</li><li>Kroki przełączasz w konsoli prowadzącego przyciskiem „Dalej” (albo strzałką w prawo). Timer startuje sam tam, gdzie krok ma czas.</li><li>Uczeń wysyła każdą odpowiedź raz. Poprawkę wyśle tylko wtedy, gdy oznaczysz jego wpis „Do poprawy”.</li><li>Na koniec zapisz wyniki: „Zapisz obraz PNG” albo „Zapisz tekst”. Jeśli ustawiony jest Dropbox, przycisk „Wyślij do Dropboxa” otwiera folder. Potem kliknij „Zakończ sesję”: wpisy uczniów znikną z serwerów.</li><li>Próba bez uczniów: dopisz do adresu konsoli prowadzącego <b>?test</b>. Wszystko działa w kartach jednej przeglądarki, bez internetu, a przycisk „Dodaj symulowane odpowiedzi” udaje telefony.</li></ol></section><section><h2>Przebieg</h2><section class='krok'><h3><span>1.</span> Próba nagrań</h3><p class='typ'>Plansza</p><p>Zeskanujcie kod i wybierzcie zespół.</p></section><section class='krok'><h3><span>2.</span> Co chcecie zmienić w szkole?</h3><p class='typ'>Krótki tekst</p><ul><li>Problem</li><li>Pierwszy krok</li></ul><p class='mal'>Wpisy idą na TV od razu, prowadzący może ukryć wpis.</p></section><section class='krok'><h3><span>3.</span> Powiedzcie nazwę zespołu</h3><p class='typ'>Nagranie z telefonu</p><p>Do 5 sekund, jak w makiecie.</p><p class='mal'>Zespół nagrywa na telefonie do 5 s, odsłuchuje i wysyła. Prowadzący zatwierdza nagrania i puszcza je na TV.</p></section><section class='krok'><h3><span>4.</span> Nagrajcie przemówienie</h3><p class='typ'>Nagranie z telefonu</p><p>Do 2 minut. Mówcie do końca albo zatrzymajcie wcześniej.</p><p class='mal'>Zespół nagrywa na telefonie do 120 s, odsłuchuje i wysyła. Prowadzący zatwierdza nagrania i puszcza je na TV.</p></section><section class='krok'><h3><span>5.</span> Koniec próby</h3><p class='typ'>Plansza</p><p>Prowadzący zapisze dane i teczkę.</p></section></section></main><main lang='en' class='w-en'><header><h1>Phone recording test</h1><p class='lead'>Test lesson only: a short and a long recording, an entry for the trip folder.</p></header><section><h2>Goal</h2><p>Test lesson only: a short and a long recording, an entry for the trip folder.</p><p>Students work in teams (default 3; you choose 2 to 10 when you open the class). One phone per team is enough.</p></section><section><h2>How to start</h2><ol><li>On a tablet or laptop open the teacher console: on the class launcher page click “Open teacher console”. The page shows the session code at the top. Do not show the console address to students. The PL/EN switch sets the session language, also on the students' phones.</li><li>On the computer connected to the TV open the TV screen with the “Open TV screen” button in the teacher console, or with “Open TV” on the class launcher page. Click “Click to start”: it turns on full screen and timer sounds.</li><li>Students scan the QR code on the TV. Anyone who cannot scan opens the address on the screen and types the code. Phones have no language switch.</li><li>Move through the steps with “Next” in the teacher console (or the right arrow key). The timer starts by itself where a step has a time.</li><li>A student sends each answer once. They can send a correction only when you mark their entry “Needs fixing”.</li><li>At the end save the results: “Save PNG image” or “Save text”. If Dropbox is set, “Send to Dropbox” opens the folder. Then click “End session”: student entries are removed from the servers.</li><li>Test without students: add <b>?test</b> to the teacher console address. Everything runs in tabs of one browser, without internet, and “Add simulated answers” acts like phones.</li></ol></section><section><h2>Steps</h2><section class='krok'><h3><span>1.</span> Recording test</h3><p class='typ'>Slide</p><p>Scan the code and choose your team.</p></section><section class='krok'><h3><span>2.</span> What do you want to change at school?</h3><p class='typ'>Short text</p><ul><li>Problem</li><li>First step</li></ul><p class='mal'>Entries go to the TV at once; the teacher can hide an entry.</p></section><section class='krok'><h3><span>3.</span> Say your team name</h3><p class='typ'>Phone recording</p><p>Up to 5 seconds, like in a mock-up.</p><p class='mal'>Each team records up to 5 s on a phone, listens and sends it. The teacher accepts recordings and plays them on the TV.</p></section><section class='krok'><h3><span>4.</span> Record a speech</h3><p class='typ'>Phone recording</p><p>Up to 2 minutes. Speak to the end or stop earlier.</p><p class='mal'>Each team records up to 120 s on a phone, listens and sends it. The teacher accepts recordings and plays them on the TV.</p></section><section class='krok'><h3><span>5.</span> End of the test</h3><p class='typ'>Slide</p><p>The teacher saves the data and the folder.</p></section></section></main><script>const p=new URLSearchParams(location.search).get('jez');function j(x){document.body.dataset.jez=x;document.documentElement.lang=x;document.querySelectorAll('.jez button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.j===x)));}document.querySelectorAll('.jez button').forEach(b=>b.addEventListener('click',()=>j(b.dataset.j)));j(p==='en'?'en':'pl');</script></body></html>

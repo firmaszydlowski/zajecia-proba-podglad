@@ -1,0 +1,28 @@
+{
+  "slug": "proba-nagran",
+  "nazwa": {
+    "pl": "Próba nagrań na telefonach",
+    "en": "Phone recording test"
+  },
+  "opis": {
+    "pl": "Zajęcia tylko do próby: krótkie i długie nagranie, wpis do teczki wyjazdu.",
+    "en": "Test lesson only: a short and a long recording, an entry for the trip folder."
+  },
+  "jez": [
+    "pl",
+    "en"
+  ],
+  "uczen": "index.html",
+  "tv": "tv-dq9scr.html",
+  "prowadzacy": "prowadzacy-ob20sq.html",
+  "podglad": "podglad-p83hcu.html",
+  "instrukcja": "instrukcja-xbx1d9.html",
+  "zespoly": 3,
+  "parametry": {
+    "k": "kod sesji",
+    "test": "tryb próbny",
+    "jez": "język: pl albo en (domyślnie pl; konsola prowadzącego ustala język sesji)",
+    "baza": "adres bazowy dla kodu QR (TV, konsola prowadzącego)",
+    "zespoly": "liczba zespołów od 2 do 10 (domyślnie z zajęć)"
+  }
+}
